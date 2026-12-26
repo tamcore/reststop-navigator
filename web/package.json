@@ -31,9 +31,9 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@fontsource/antonio": "^5.2.8",
-		"@fontsource/geist": "^5.2.8",
-		"@fontsource/jetbrains-mono": "^5.2.8",
+		"@fontsource/antonio": "^6.0.0",
+		"@fontsource/geist": "^6.0.0",
+		"@fontsource/jetbrains-mono": "^6.0.0",
 		"leaflet": "^1.9.4"
 	}
 }
